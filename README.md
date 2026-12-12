@@ -16,7 +16,7 @@ Open `index.html` in a modern browser. Search and playback require an internet c
 8. Wait for GitHub to publish the site. The Pages URL will appear in that section.
 
 ## Music source and rights
-Search uses the Internet Archive advanced-search and metadata endpoints. It surfaces recordings in the Archive's audio collection; availability, playback, and reuse rights vary by item. Check each item's details and rights information before downloading, redistributing, or reusing recordings. Soundwave does not host or copy the music files.
+The Discover page now opens with a Chill starter mix and includes Rock, Country, Hip-Hop, Pop, Jazz, Classical, Electronic, and Blues genre shortcuts. Search uses the Internet Archive advanced-search and metadata endpoints to find recordings with browser-playable audio files. Availability, playback, and reuse rights vary by item. Check each item's details and rights information before downloading, redistributing, or reusing recordings. Soundwave does not host or copy the music files.
 
 ## Personalization
 Custom backgrounds and appearance settings are stored in this browser's local storage. A large uploaded background image is stored locally in the browser (up to 5 MB), not uploaded to GitHub.
